@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>System Error | Mammo-Scan</title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css">
+    <style>
+        body { background: #020b16; color: white; height: 100vh; display: flex; align-items: center; justify-content: center; overflow: hidden; }
+        .aura { position: absolute; width: 100%; height: 100%; background: radial-gradient(circle at 50% 50%, #431010 0%, #020b16 100%); z-index: -1; }
+        .glass-card { background: rgba(255, 255, 255, 0.03); backdrop-filter: blur(25px); border: 1px solid #ff4444; border-radius: 40px; padding: 60px; text-align: center; max-width: 600px; }
+    </style>
+</head>
+<body>
+    <div class="aura"></div>
+    <div class="glass-card shadow-lg">
+        <h1 style="color: #ff4444; font-weight: 900; letter-spacing: 5px;">{{ msg }}</h1>
+        <p class="opacity-75 mt-4 mb-5">{{ detail }}</p>
+        <a href="/dashboard" class="btn btn-outline-danger px-5 rounded-pill fw-bold">RE-UPLOAD SCAN</a>
+    </div>
+</body>
+</html>
